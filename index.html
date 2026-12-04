@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shen Chen | HomePage | BUPT</title>
+  <meta name="description" content="Personal homepage of Shen Chen, master's student at the Wireless Signal Processing and Networks Laboratory (WSPN), Beijing University of Posts and Telecommunications.">
+  <meta property="og:title" content="Shen Chen | HomePage | BUPT">
+  <meta property="og:description" content="Master's student at WSPN Lab, BUPT.">
+  <meta property="og:type" content="profile">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #333333;
+      --heading: #111111;
+      --muted: #6f6f6f;
+      --link: #3f51b5;
+      --border: #e0e0e0;
+      --panel: #fafafa;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .site-header a { font-weight: 600; color: var(--heading); }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+
+    .profile {
+      text-align: center;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--link);
+      font-size: 2.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .profile h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--heading);
+      letter-spacing: -0.01em;
+    }
+
+    .role {
+      margin: 0 0 20px;
+      font-weight: 600;
+      color: var(--heading);
+    }
+
+    .affiliation {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .affiliation a { color: var(--link); }
+
+    .section { padding-top: 40px; }
+
+    .section h2 {
+      margin: 0 0 16px;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--heading);
+    }
+
+    .bio { margin: 0; }
+
+    dl.info { margin: 0; }
+
+    dl.info div {
+      display: flex;
+      gap: 12px;
+      padding: 6px 0;
+    }
+
+    dl.info dt {
+      flex: 0 0 76px;
+      color: var(--muted);
+    }
+
+    dl.info dd { margin: 0; word-break: break-all; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      main { padding: 40px 20px 56px; }
+      .profile h1 { font-size: 1.7rem; }
+      dl.info div { flex-direction: column; gap: 0; }
+      dl.info dt { flex: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="./">Shen Chen</a> | HomePage | BUPT
+  </header>
+
+  <main>
+    <section class="profile">
+      <div class="avatar" aria-hidden="true">SC</div>
+      <h1>Shen Chen</h1>
+      <p class="role">Master's Student</p>
+      <p class="affiliation">
+        Wireless Signal Processing and Networks Laboratory (WSPN)<br>
+        Key Laboratory of Universal Wireless Communication, Ministry of Education<br>
+        School of Information and Communication Engineering<br>
+        <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener">Beijing University of Posts and Telecommunications (BUPT)</a>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Biography</h2>
+      <p class="bio">
+        I am a master's student at the Wireless Signal Processing and Networks
+        Laboratory (WSPN), Beijing University of Posts and Telecommunications (BUPT).
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <dl class="info">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:chenshen666@bupt.edu.cn">chenshen666@bupt.edu.cn</a></dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>Beijing, China</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://github.com/sc-Shen/sc-Shen.github.io" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</body>
+</html>
